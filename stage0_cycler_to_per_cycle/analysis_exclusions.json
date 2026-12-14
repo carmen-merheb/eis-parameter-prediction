@@ -1,0 +1,10 @@
+{
+  "policy_version": 1,
+  "source": "User instruction on 2026-10-13: drop Carac 9 from every cell and the B4 artefact characterizations",
+  "global_caracs": [9],
+  "cell_caracs": {"4": [11]},
+  "B4_scope_note": "Carac 11 is the only B4 artefact label explicitly documented in the current project. Additional B4 labels require exact characterization numbers; do not guess from target values.",
+  "applies_to": "All reference voltages, both fitting procedures, primary alignment/window/feature/training/evaluation tables",
+  "original_measurements_and_fits": "Retained unchanged for provenance; no refitting required",
+  "automatic_outlier_exclusion": false
+}

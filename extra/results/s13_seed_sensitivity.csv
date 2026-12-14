@@ -1,0 +1,41 @@
+setting,run,error_pct
+"A: old kernel, 2 restarts",0,3.850014905652791
+"A: old kernel, 2 restarts",1,3.8374869510057525
+"A: old kernel, 2 restarts",2,3.819306409959806
+"A: old kernel, 2 restarts",3,3.8410414827029262
+"A: old kernel, 2 restarts",4,3.9473970008564594
+"A: old kernel, 2 restarts",5,3.785687431301518
+"A: old kernel, 2 restarts",6,3.798912801274047
+"A: old kernel, 2 restarts",7,3.855408128383811
+"A: old kernel, 2 restarts",8,3.7989084683443304
+"A: old kernel, 2 restarts",9,3.903356935329267
+"B: old kernel, 10 restarts",0,3.850013973899468
+"B: old kernel, 10 restarts",1,3.8445910071891594
+"B: old kernel, 10 restarts",2,3.804618822674856
+"B: old kernel, 10 restarts",3,3.80339108131358
+"B: old kernel, 10 restarts",4,3.8441045669306644
+"B: old kernel, 10 restarts",5,3.865041102409279
+"B: old kernel, 10 restarts",6,3.836836499311464
+"B: old kernel, 10 restarts",7,3.799894258830589
+"B: old kernel, 10 restarts",8,3.7989042037723855
+"B: old kernel, 10 restarts",9,3.8492504854730307
+"C: group kernel, 10 restarts",0,3.841013645493919
+"C: group kernel, 10 restarts",1,3.846535361935469
+"C: group kernel, 10 restarts",2,3.84656374726889
+"C: group kernel, 10 restarts",3,3.845659105285346
+"C: group kernel, 10 restarts",4,3.8465477524228606
+"C: group kernel, 10 restarts",5,3.84654176840042
+"C: group kernel, 10 restarts",6,3.847739850908535
+"C: group kernel, 10 restarts",7,3.846561203003893
+"C: group kernel, 10 restarts",8,3.8465512289880026
+"C: group kernel, 10 restarts",9,3.836978434762207
+"D: group kernel, 10 restarts, 5 seeds averaged",0,3.8452639224812963
+"D: group kernel, 10 restarts, 5 seeds averaged",1,3.8401462583870156
+"D: group kernel, 10 restarts, 5 seeds averaged",2,3.8273522730819196
+"D: group kernel, 10 restarts, 5 seeds averaged",3,3.8278667698927387
+"D: group kernel, 10 restarts, 5 seeds averaged",4,3.837888554012386
+"D: group kernel, 10 restarts, 5 seeds averaged",5,3.8421896290538817
+"D: group kernel, 10 restarts, 5 seeds averaged",6,3.831648076141571
+"D: group kernel, 10 restarts, 5 seeds averaged",7,3.830326471242883
+"D: group kernel, 10 restarts, 5 seeds averaged",8,3.82703011238905
+"D: group kernel, 10 restarts, 5 seeds averaged",9,3.8318912321234384

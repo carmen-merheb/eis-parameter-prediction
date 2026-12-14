@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "confirmation_date": "2026-10-14",
+  "source": "User confirms Step 05/06: all eight cells logged at 1.0 s during the shared logging epoch and 0.5 s elsewhere; cycling current magnitude 100 A.",
+  "base_retained_sample_interval_s": 0.5,
+  "short_epoch_time_multiplier": 2.0,
+  "confirmed_correction_cells": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cycling_current_magnitude_A": 100.0,
+  "regime_detection": {
+    "centered_rolling_median_cycles": 501,
+    "short_regime_max_fraction_of_nominal_half_time": 0.75,
+    "minimum_contiguous_epoch_cycles": 1000,
+    "boundary_provenance": "Inferred from the saved cycle-duration regime; no target values or capacitance thresholds used"
+  },
+  "F3_timing_status": "Confirmed: same logging-interval correction as B1-B6, not a separate physical fix.",
+  "duration_variation": "Preserve observed variation: 4.5 -> 9 s, 5 -> 10 s, 5.5 -> 11 s; do not clamp each half-cycle to 10 s",
+  "elapsed_time_scope": "Corrected retained-record elapsed time; does not restore deleted calendar gaps",
+  "EIS_or_cycle_counter_changes": "None",
+  "F3_user_reported_epoch_approx_cycles": [
+    58150,
+    166870
+  ],
+  "user_reported_calendar_day_range_approx": [
+    40.7,
+    115.7
+  ],
+  "F3_epoch_boundaries": "Use inferred sample-index boundaries in these saved tables; user cycle limits are approximate and from another segmentation pipeline.",
+  "physical_lookback": "1 second = 2 samples at 0.5 s, 1 sample at 1.0 s; integrate/interpolate correctly across logger switches.",
+  "user_declared_F3_characterisation_anchors": {
+    "1": 0,
+    "2": 1047,
+    "3": 8047,
+    "4": 39219,
+    "5": 63316,
+    "6": 79813,
+    "7": 157614,
+    "8": 187508
+  },
+  "characterisation_anchor_note": "Current user table matches XLSX; retain MATLAB alternative and preserve count-based alignment provenance."
+}
