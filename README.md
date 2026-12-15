@@ -1,7 +1,7 @@
 # Predicting the equivalent-circuit parameters of aging lithium-ion capacitors from cycling voltage
  
 Code and data for the paper *Predicting the Equivalent-Circuit Parameters of Aging Lithium-Ion Capacitors from
-Cycling Voltage* (C. Merheb et al., in preparation).
+Cycling Voltage*.
  
 Eight lithium-ion capacitors (B1–B8) were cycled at ±100 A and 40 °C in three voltage windows (F1 2.2–3.0 V,
 F2 3.0–3.8 V, F3 2.2–3.8 V), with impedance spectra (EIS) at 2.2, 3.0 and 3.8 V at each characterization. This
